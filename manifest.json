@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "YouTube UnNormalizer",
+    "version": "1.0",    "description": "YouTubeのラウドネスノーマライゼーションを誤魔化すツール。",
+    "permissions": ["scripting"],
+    "host_permissions": ["https://www.youtube.com/*"],
+    "content_scripts": [
+    {
+        "matches": ["https://www.youtube.com/*"],
+        "js": ["content.js"],
+        "world": "MAIN", 
+        "run_at": "document_end"
+    }
+    ],
+    "icons": {
+    "16": "Icon.png",
+    "48": "Icon.png",
+    "128": "Icon.png"
+    }
+  }
